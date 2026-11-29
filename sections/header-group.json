@@ -82,7 +82,7 @@
         "drawer_button_36jTwt": {
           "type": "drawer_button",
           "settings": {
-            "label": "Flash Sale: Bundles",
+            "label": "Bundle & Save",
             "link": "shopify://pages/bundle-builder",
             "style": "filled"
           }
