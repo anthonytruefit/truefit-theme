@@ -16,7 +16,6 @@
       "blocks": {
         "announcement_UygdaE": {
           "type": "announcement",
-          "disabled": true,
           "settings": {
             "text": "SUBSCRIBE AND SAVE 30%",
             "link": "shopify://pages/subscribe-and-save"
@@ -25,8 +24,8 @@
         "e012bf18-c18d-4654-93dc-78af71f42f3a": {
           "type": "announcement",
           "settings": {
-            "text": "CYBER WEEK: BUY 2 GET 1 FREE",
-            "link": "shopify://pages/cyber-week-buy-2-get-1-free"
+            "text": "BUNDLE & SAVE 20%",
+            "link": "shopify://pages/bundle-builder"
           }
         },
         "announcement-bar-0": {
