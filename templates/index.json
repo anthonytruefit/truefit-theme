@@ -14,6 +14,7 @@
       "blocks": {
         "slide_K7tetm": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "media_type": "image",
             "image": "shopify://shop_images/TrueFit_Cyber_Week_Essentials.png",
@@ -82,6 +83,7 @@
         },
         "slide_ERyfrE": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "media_type": "image",
             "image": "shopify://shop_images/TRUEFIT_Cyber_Week_Free_Gifts_2880x1620_da56429f-1ae4-498b-b53d-825a28b5154e.png",
@@ -150,7 +152,6 @@
         },
         "slide_BVaqw9": {
           "type": "slide",
-          "disabled": true,
           "settings": {
             "media_type": "image",
             "image": "shopify://shop_images/The_Daily_Foundation_Bundle_WEB.png",
@@ -219,7 +220,6 @@
         },
         "slide_3wVE4H": {
           "type": "slide",
-          "disabled": true,
           "settings": {
             "media_type": "image",
             "image": "shopify://shop_images/ChatGPT_Image_Jun_21_2026_06_53_36_PM.png",
@@ -288,7 +288,6 @@
         },
         "slide_NMkhkD": {
           "type": "slide",
-          "disabled": true,
           "settings": {
             "media_type": "image",
             "image": "shopify://shop_images/Creatine_website_banner_WEB.png",

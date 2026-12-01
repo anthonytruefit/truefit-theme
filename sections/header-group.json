@@ -16,9 +16,10 @@
       "blocks": {
         "announcement_UygdaE": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
-            "text": "AMINOLEAN FLASH SALE: SAVE 40% ON SELECT FLAVORS",
-            "link": "shopify://products/aminolean-pre-workout-pink-lemonade-copy"
+            "text": "SUBSCRIBE AND SAVE 30%",
+            "link": "shopify://pages/subscribe-and-save"
           }
         },
         "e012bf18-c18d-4654-93dc-78af71f42f3a": {
@@ -30,6 +31,7 @@
         },
         "announcement-bar-0": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "CYBER WEEK: FREE GIFTS IN CART",
             "link": "shopify://pages/cyber-week-buy-2-get-1-free"
@@ -37,6 +39,7 @@
         },
         "e14fdfd1-fef8-468c-913a-a1c7dcf72970": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "CYBER WEEK: SUBSCRIBE & SAVE 30%",
             "link": "shopify://pages/subscribe-and-save"
