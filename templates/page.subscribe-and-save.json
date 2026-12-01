@@ -11,7 +11,6 @@
   "sections": {
     "tf_hero": {
       "type": "tf-sns-hero",
-      "disabled": true,
       "settings": {
         "eyebrow": "",
         "headline": "",
@@ -167,6 +166,7 @@
         "product_card_C9a4E9",
         "product_card_twGYgE"
       ],
+      "disabled": true,
       "name": "S&S Products (grid)",
       "settings": {
         "eyebrow": "CYBER WEEK 2026",
@@ -174,17 +174,17 @@
         "button_label": "Save 30%",
         "columns_desktop": 3,
         "columns_mobile": "2",
-        "background": "#FCFCEA",
-        "eyebrow_color": "#40738D",
-        "headline_color": "#0A1A4F",
-        "card_bg": "#FFFFFF",
-        "media_bg": "#FFFFFF",
-        "card_border": "#EFEFE2",
-        "title_color": "#0A1A4F",
-        "price_color": "#0A1A4F",
-        "text_color": "#40738D",
-        "btn_bg": "#0A1A4F",
-        "btn_text": "#FFFFFF",
+        "background": "#fcfcea",
+        "eyebrow_color": "#40738d",
+        "headline_color": "#0a1a4f",
+        "card_bg": "#ffffff",
+        "media_bg": "#ffffff",
+        "card_border": "#efefe2",
+        "title_color": "#0a1a4f",
+        "price_color": "#0a1a4f",
+        "text_color": "#40738d",
+        "btn_bg": "#0a1a4f",
+        "btn_text": "#ffffff",
         "headline_size": 34
       }
     },
