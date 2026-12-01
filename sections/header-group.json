@@ -30,10 +30,9 @@
         },
         "announcement-bar-0": {
           "type": "announcement",
-          "disabled": true,
           "settings": {
-            "text": "CYBER WEEK: FREE GIFTS IN CART",
-            "link": "shopify://pages/cyber-week-buy-2-get-1-free"
+            "text": "PICK YOUR FREE GIFT ON ORDERS $100+",
+            "link": ""
           }
         },
         "e14fdfd1-fef8-468c-913a-a1c7dcf72970": {
@@ -158,7 +157,7 @@
             "product": "aminolean-pink-lemonade",
             "title": "AminoLean Energy",
             "description": "Natural energy from green tea with vegan amino acids.",
-            "badge": "FLASH SALE"
+            "badge": ""
           }
         },
         "drawer_featured_product_fR8emb": {
@@ -173,8 +172,8 @@
         "drawer_image_banner_w8xqNf": {
           "type": "drawer_image_banner",
           "settings": {
-            "image": "shopify://shop_images/TrueFit_Cyber_Week_Essentials.png",
-            "link": "shopify://pages/cyber-week-buy-2-get-1-free",
+            "image": "shopify://shop_images/The_Daily_Foundation_Bundle_WEB.png",
+            "link": "shopify://products/daily-foundation-bundle",
             "alt": ""
           }
         },
