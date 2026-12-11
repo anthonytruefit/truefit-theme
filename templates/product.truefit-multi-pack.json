@@ -53,7 +53,7 @@
         "custom_flavor_swatch_6xcjiP": {
           "type": "custom_flavor_swatch",
           "settings": {
-            "image": "shopify://shop_images/DTC_TrueFit2LB_Vanilla-RT.png",
+            "image": "shopify://shop_images/NEWMOCK_TrueFit2LBVanilla-Italics_1.png",
             "caption": "Vanilla",
             "size_text": "20 Servings",
             "tag_text": "Best Seller",
@@ -64,7 +64,7 @@
         "custom_flavor_swatch_PpNQiJ": {
           "type": "custom_flavor_swatch",
           "settings": {
-            "image": "shopify://shop_images/DTC_TrueFit2LB_Chocolate-RT.png",
+            "image": "shopify://shop_images/NEWMOCK_TrueFit2LBChoc-Italics_1.png",
             "caption": "Chocolate",
             "size_text": "20 Servings",
             "tag_text": "Top Reviewed",
@@ -75,7 +75,7 @@
         "custom_flavor_swatch_gjPmiC": {
           "type": "custom_flavor_swatch",
           "settings": {
-            "image": "shopify://shop_images/TrueFitGrassFed_DubaiChocolate_20Serv_101725-14_Front_HighRes.png",
+            "image": "shopify://shop_images/NEWMOCK_TrueFit2LBDubai.png",
             "caption": "Dubai Chocolate",
             "size_text": "20 Servings",
             "tag_text": "Sold Out",
@@ -86,7 +86,7 @@
         "custom_flavor_swatch_8XxVr7": {
           "type": "custom_flavor_swatch",
           "settings": {
-            "image": "shopify://shop_images/ProteinVarietyPackBundle.png",
+            "image": "shopify://shop_images/TFVarietyPackFiber.png",
             "caption": "Variety Pack",
             "size_text": "60 Servings",
             "tag_text": "Sold Out",
@@ -97,7 +97,7 @@
         "custom_flavor_swatch_AyML78": {
           "type": "custom_flavor_swatch",
           "settings": {
-            "image": "shopify://shop_images/TrueFitbundle.png",
+            "image": "shopify://shop_images/TFEssentialsFiberRender.png",
             "caption": "Essentials Pack",
             "size_text": "40 Servings",
             "tag_text": "Save 15%",
