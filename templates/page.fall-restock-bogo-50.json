@@ -101,6 +101,7 @@
         },
         "product_card_PDwkGc": {
           "type": "product_card",
+          "disabled": true,
           "settings": {
             "product": "truefit-protein-powder-dubai-chocolate"
           }
@@ -288,7 +289,7 @@
         "text_z3WAqJ": {
           "type": "text",
           "settings": {
-            "text": "<p>*One-time purchase only. Discount does not stack with subscription offers. Products must be added directly from the Cyber Week sale page to be eligible.</p>"
+            "text": "<p>*One-time purchase only. Discount does not stack with subscription offers. Products must be added directly from the Start Strong, Say Strong sale page to be eligible.</p>"
           }
         },
         "button_jNhhmJ": {
