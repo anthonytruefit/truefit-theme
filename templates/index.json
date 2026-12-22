@@ -287,6 +287,7 @@
         },
         "slide_NMkhkD": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "media_type": "image",
             "image": "shopify://shop_images/Creatine_website_banner_WEB.png",

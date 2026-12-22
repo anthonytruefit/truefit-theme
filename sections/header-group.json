@@ -14,6 +14,13 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
+        "announcement-bar-0": {
+          "type": "announcement",
+          "settings": {
+            "text": "NEW YEAR BOGO 50% EVENT IS LIVE",
+            "link": ""
+          }
+        },
         "announcement_UygdaE": {
           "type": "announcement",
           "settings": {
@@ -26,13 +33,6 @@
           "settings": {
             "text": "BUNDLE & SAVE 20%",
             "link": "shopify://pages/bundle-builder"
-          }
-        },
-        "announcement-bar-0": {
-          "type": "announcement",
-          "settings": {
-            "text": "PICK YOUR FREE GIFT ON ORDERS $100+",
-            "link": ""
           }
         },
         "e14fdfd1-fef8-468c-913a-a1c7dcf72970": {
@@ -52,9 +52,9 @@
         }
       },
       "block_order": [
+        "announcement-bar-0",
         "announcement_UygdaE",
         "e012bf18-c18d-4654-93dc-78af71f42f3a",
-        "announcement-bar-0",
         "e14fdfd1-fef8-468c-913a-a1c7dcf72970",
         "announcement_ibr3FL"
       ],
