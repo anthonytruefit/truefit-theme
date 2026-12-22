@@ -11,6 +11,7 @@
   "sections": {
     "tf_hero": {
       "type": "tf-sns-hero",
+      "disabled": true,
       "settings": {
         "eyebrow": "",
         "headline": "",
@@ -166,10 +167,9 @@
         "product_card_C9a4E9",
         "product_card_twGYgE"
       ],
-      "disabled": true,
       "name": "S&S Products (grid)",
       "settings": {
-        "eyebrow": "CYBER WEEK 2026",
+        "eyebrow": "Start strong. Stay Strong.",
         "headline": "Subscribe and save 30%",
         "button_label": "Save 30%",
         "columns_desktop": 3,
