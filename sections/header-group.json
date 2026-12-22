@@ -18,7 +18,7 @@
           "type": "announcement",
           "settings": {
             "text": "NEW YEAR BOGO 50% EVENT IS LIVE",
-            "link": ""
+            "link": "https://rspnutrition.com/pages/bogo-50-start-strong-stay-strong"
           }
         },
         "announcement_UygdaE": {
@@ -173,7 +173,7 @@
           "type": "drawer_image_banner",
           "settings": {
             "image": "shopify://shop_images/NYNBOGODsK_a27c355b-08a8-433b-8987-f5f67c979fd9.png",
-            "link": "shopify://products/daily-foundation-bundle",
+            "link": "https://rspnutrition.com/pages/bogo-50-start-strong-stay-strong",
             "alt": ""
           }
         },
