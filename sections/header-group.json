@@ -30,6 +30,7 @@
         },
         "e012bf18-c18d-4654-93dc-78af71f42f3a": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "BUNDLE & SAVE 20%",
             "link": "shopify://pages/bundle-builder"
